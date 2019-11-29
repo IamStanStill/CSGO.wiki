@@ -1,4 +1,4 @@
-Welcome to the CSGO wiki!
+Welcome to Stan's CSGO resources!
 
 **So That We May Be Free** <br />
 https://sothatwemaybefree.com/ << Callouts, Smokes, Flashes & Moly's
