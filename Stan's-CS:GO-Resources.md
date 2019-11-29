@@ -1,7 +1,6 @@
 Welcome to Stan's CSGO resources!
 
 # Utility Resources
-***
 **So That We May Be Free** <br />
 https://sothatwemaybefree.com/ << Callouts, Smokes, Flashes & Moly's
 
@@ -11,7 +10,7 @@ http://www.csgonades.com/ << Smokes, Flashes, Moly's
 **Total CS:GO** <br />
 https://totalcsgo.com/ << Callouts, Keybinds, Console Commands
 
-#Stan's Config Files
+# Stan's Config Files
 ***
 **Autoexec** <br />
 https://github.com/IamStanStill/CSGO/blob/master/autoexec.cfg
