@@ -11,7 +11,6 @@ http://www.csgonades.com/ << Smokes, Flashes, Moly's
 https://totalcsgo.com/ << Callouts, Keybinds, Console Commands
 
 # Stan's Config Files
-***
 **Autoexec** <br />
 https://github.com/IamStanStill/CSGO/blob/master/autoexec.cfg
 
