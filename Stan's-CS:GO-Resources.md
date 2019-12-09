@@ -1,6 +1,4 @@
-Welcome to Stan's CSGO resources!
-
-# Utility Resources
+# Recommended Utility Resources
 **So That We May Be Free** <br />
 https://sothatwemaybefree.com/ << Callouts, Smokes, Flashes & Moly's
 
