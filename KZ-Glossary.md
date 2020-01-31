@@ -1,4 +1,4 @@
-**forced perf**	  		Map contains distances that are nearly impossible to reach with 275 prespeed
+**forced perf**	  		Map contains distances that are nearly impossible to reach with 275 prespeed  
 **hard tech ** 
 **ladder-bhop chain**		A series of consecutive ladders and bhops without any blocks to land on in between
 **hard multihop**			Contains long or difficult multihop sections
