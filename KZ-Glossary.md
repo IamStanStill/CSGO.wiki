@@ -12,13 +12,13 @@
 * **run and crouch** Player must run forward and crouch at the right time to clear a gap.
 * **pixel-surf skip** Unintended skip that uses a pixel surf
 * **255 lj block** Map contains one or more numbered 255 lj blocks
-260 lj block			Map contains one or more numbered 260 lj blocks
-265 lj block			Map contains one or more numbered 265 lj blocks
-300 block			A numbered block that must be bhopped 
-cubby bhop			A player must bhop in and out of multiple constrained spaces
-180 ladder			A ladder where the destination block is directly behind the player facing the ladder
-gap surf			Multiple surf ramps separated by gaps that the player must strafe out of and back in to clear
-spikes				Contains sections where you have to bhop on spikes
+* **260 lj block** Map contains one or more numbered 260 lj blocks
+* **265 lj block** Map contains one or more numbered 265 lj blocks
+* **300 block** A numbered block that must be bhopped 
+* **cubby bhop** A player must bhop in and out of multiple constrained spaces
+* **180 ladder** A ladder where the destination block is directly behind the player facing the ladder
+* **gap surf** Multiple surf ramps separated by gaps that the player must strafe out of and back in to clear
+* **spikes** Contains sections where you have to bhop on spikes
 strafeheavy			Map contains long distances that require good strafes to clear
 boxtech				When a player has to make abrupt 90 degree turns in the air
 gap jump			When a player has to jump through a small gap that's only slightly wider than the player model
