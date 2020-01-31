@@ -1,10 +1,10 @@
-* **forced perf**	  		Map contains distances that are nearly impossible to reach with 275 prespeed  
+* **forced perf** Map contains distances that are nearly impossible to reach with 275 prespeed  
 * **hard tech ** 
-**ladder-bhop chain**		A series of consecutive ladders and bhops without any blocks to land on in between
-**hard multihop**			Contains long or difficult multihop sections
-**kurouch**				A bhop technique where you crouch bhop and turn around when you don't hit a perf
-headbanger			When a player has to strafe out and duck at the right time to clear a low ceiling or obstacle
-timed ladder			A player can only remain on the ladder for a fixed amount of time. No checkpoints allowed
+* **ladder-bhop chain**	A series of consecutive ladders and bhops without any blocks to land on in between
+* **hard multihop** Contains long or difficult multihop sections
+* **kurouch** A bhop technique where you crouch bhop and turn around when you don't hit a perf
+* **headbanger** When a player has to strafe out and duck at the right time to clear a low ceiling or obstacle
+* **timed ladder** A player can only remain on the ladder for a fixed amount of time. No checkpoints allowed
 weirdjump			Map forces a player to bhop after falling from a higher surface without jumping off first
 bhop				Player must use the scroll wheel to jump
 surf-bhop chain			A series of consecutive surfs and bhops without any blocks to land on in between
