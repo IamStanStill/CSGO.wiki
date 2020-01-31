@@ -5,13 +5,13 @@
 * **kurouch** A bhop technique where you crouch bhop and turn around when you don't hit a perf
 * **headbanger** When a player has to strafe out and duck at the right time to clear a low ceiling or obstacle
 * **timed ladder** A player can only remain on the ladder for a fixed amount of time. No checkpoints allowed
-weirdjump			Map forces a player to bhop after falling from a higher surface without jumping off first
-bhop				Player must use the scroll wheel to jump
-surf-bhop chain			A series of consecutive surfs and bhops without any blocks to land on in between
-comb				Easy maps with good flow. Most blocks can be bhopped
-run and crouch			Player must run forward and crouch at the right time to clear a gap.
-pixel-surf ski			Unintended skip that uses a pixel surf
-255 lj block			Map contains one or more numbered 255 lj blocks
+* **weirdjump** Map forces a player to bhop after falling from a higher surface without jumping off first
+* **bhop** Player must use the scroll wheel to jump
+* **surf-bhop chain** A series of consecutive surfs and bhops without any blocks to land on in between
+* **comb** Easy maps with good flow. Most blocks can be bhopped
+* **run and crouch** Player must run forward and crouch at the right time to clear a gap.
+* **pixel-surf skip** Unintended skip that uses a pixel surf
+* **255 lj block** Map contains one or more numbered 255 lj blocks
 260 lj block			Map contains one or more numbered 260 lj blocks
 265 lj block			Map contains one or more numbered 265 lj blocks
 300 block			A numbered block that must be bhopped 
