@@ -1,5 +1,5 @@
-**forced perf**	  		Map contains distances that are nearly impossible to reach with 275 prespeed  
-**hard tech ** 
+* **forced perf**	  		Map contains distances that are nearly impossible to reach with 275 prespeed  
+* **hard tech ** 
 **ladder-bhop chain**		A series of consecutive ladders and bhops without any blocks to land on in between
 **hard multihop**			Contains long or difficult multihop sections
 **kurouch**				A bhop technique where you crouch bhop and turn around when you don't hit a perf
